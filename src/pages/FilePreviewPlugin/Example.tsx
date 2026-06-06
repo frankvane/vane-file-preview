@@ -24,7 +24,7 @@ import {
   createOfficePreviewPlugin,
   createZipPreviewPlugin,
   type FileInfo,
-} from "vane-file-preview";
+} from "@dev_xiaoyun/vane-file-preview";
 
 // 示例文件列表 - 从各个单独示例文件中提取的准确 FileInfo 数据
 const exampleFiles: FileInfo[] = [
@@ -213,6 +213,13 @@ const exampleFiles: FileInfo[] = [
     type: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
     extension: ".pptx",
     url: "./sample.pptx",
+  },
+  {
+    name: "答辩.pptx",
+    size: 34434637,
+    type: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    extension: ".pptx",
+    url: "./答辩.pptx",
   },
 
   // CSV预览文件 (来自 CsvPreviewDemo.tsx)
@@ -457,3 +464,4 @@ export default function FilePreviewExample() {
     </DemoPage>
   );
 }
+
